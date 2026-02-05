@@ -1,0 +1,30 @@
+/* Sembunyikan elemen yang memiliki kelas .no-print */
+.no-print {
+    display: none !important;
+}
+
+/* Atur ulang layout body untuk print */
+body {
+    background-color: #fff !important;
+}
+
+/* Pastikan container hasil mengambil lebar penuh */
+#hasil-container {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100%;
+    display: grid !important;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 0.5rem !important;
+    padding: 0.5rem !important;
+    margin: 0 !important;
+    border: none !important;
+    box-shadow: none !important;
+    background-color: transparent !important;
+}
+
+.label-item {
+    page-break-inside: avoid;
+    border: 1px solid #333 !important;
+}

@@ -1,0 +1,30 @@
+id
+jenis_barang (ambil dari table_jenis)
+kategori ( ambil dari table_kategori)
+tanggal_perolehan ( format yyyy_mm_dd )
+nama_barang
+sumber_pembiyaan
+kode_barang
+volume
+detail
+luas_tanah
+luas_bangunan
+satuan
+no_surat
+no_sertifikat
+status_tanah
+status_bangunan
+letak_kalamat
+pemanfaat
+penggunaan_saat_ini
+kondisi
+nilai_perolehan
+tanggal_perolehan
+pelaksana_kegiatan ( ambil dari tabel "village_offical" )
+upload_foto
+link_dokumen
+koordinat ( lat, long )
+is_mappable ( if true : show koordinat, if false : hide koordinat )
+is_bookable
+created_at
+updated_at
